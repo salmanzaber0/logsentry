@@ -1,0 +1,4 @@
+time,ip,user,count,rule,window_end
+2026-12-10 00:10:00,192.168.1.200,"admin, root",8,brute_force,2026-12-10 00:11:10
+2026-12-10 00:30:00,192.168.1.99,"git, mysql, oracle, pi, postgres, ubuntu",6,brute_force,2026-12-10 00:31:40
+2026-12-10 00:30:00,192.168.1.99,"git, mysql, oracle, pi, postgres, ubuntu",6,password_spraying,2026-12-10 00:31:40

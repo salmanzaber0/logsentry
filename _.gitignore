@@ -1,0 +1,6 @@
+__pycache__/
+.pytest_cache/
+# real logs must never be committed - sanitise them first (sanitize_log.py)
+raw*.log
+auth.log
+auth.log.*

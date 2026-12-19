@@ -13,8 +13,7 @@ def make_log(ip, user, seconds_list, word="Failed", date="2026-12-14", base_min=
 
 
 def entries_from(lines):
-    entries, _ = parse_lines(lines)
-    return entries
+    return parse_lines(lines).entries
 
 
 def test_burst_is_flagged():
@@ -79,7 +78,7 @@ def test_same_user_repeated_is_not_spraying():
 
 
 def test_sample_log_flags_attacker_but_not_slow_ip():
-    entries, _, _ = parse_file("sample_auth.log")
+    entries = parse_file("sample_auth.log").entries
     flagged = detect_bruteforce(entries, threshold=5, window_seconds=120)
     assert "192.168.1.200" in flagged
     assert "192.168.1.60" not in flagged

@@ -1,0 +1,26 @@
+[
+  {
+    "time": "2026-12-10 00:10:00",
+    "ip": "192.168.1.200",
+    "user": "admin, root",
+    "count": 8,
+    "rule": "brute_force",
+    "window_end": "2026-12-10 00:11:10"
+  },
+  {
+    "time": "2026-12-10 00:30:00",
+    "ip": "192.168.1.99",
+    "user": "git, mysql, oracle, pi, postgres, ubuntu",
+    "count": 6,
+    "rule": "brute_force",
+    "window_end": "2026-12-10 00:31:40"
+  },
+  {
+    "time": "2026-12-10 00:30:00",
+    "ip": "192.168.1.99",
+    "user": "git, mysql, oracle, pi, postgres, ubuntu",
+    "count": 6,
+    "rule": "password_spraying",
+    "window_end": "2026-12-10 00:31:40"
+  }
+]

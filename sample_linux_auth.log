@@ -1,0 +1,52 @@
+Dec  9 23:55:30 demo-vm sshd[8629]: Accepted password for alice from 192.168.1.12 port 44823 ssh2
+Dec  9 23:55:30 demo-vm sshd[8402]: pam_unix(sshd:session): session opened for user alice(uid=1000) by (uid=0)
+Dec  9 23:56:00 demo-vm sshd[1075]: Failed password for invalid user test from 10.0.0.50 port 45000 ssh2
+Dec 10 00:00:00 demo-vm CRON[2211]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 10 00:01:40 demo-vm sshd[4111]: Accepted publickey for bob from 192.168.1.12 port 58018 ssh2
+Dec 10 00:01:40 demo-vm sshd[4025]: pam_unix(sshd:session): session opened for user bob(uid=1000) by (uid=0)
+Dec 10 00:02:30 demo-vm sshd[9320]: pam_unix(sshd:session): session closed for user alice
+Dec 10 00:05:00 demo-vm sudo: alice : TTY=pts/0 ; PWD=/home/alice ; USER=root ; COMMAND=/usr/bin/apt update
+Dec 10 00:08:40 demo-vm sshd[9387]: pam_unix(sshd:session): session closed for user bob
+Dec 10 00:10:00 demo-vm CRON[2211]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 10 00:10:00 demo-vm sshd[1975]: Invalid user admin from 192.168.1.200 port 40000
+Dec 10 00:10:00 demo-vm sshd[1584]: Failed password for root from 192.168.1.200 port 40000 ssh2
+@@@ ###### corrupted entry ######
+Dec 10 00:10:00 demo-vm sshd[2392]: Failed password for invalid user test from 10.0.0.50 port 45001 ssh2
+Dec 10 00:10:10 demo-vm sshd[4116]: Failed password for invalid user admin from 192.168.1.200 port 40001 ssh2
+Dec 10 00:10:20 demo-vm sshd[4963]: Invalid user admin from 192.168.1.200 port 40002
+Dec 10 00:10:20 demo-vm sshd[1492]: Failed password for invalid user admin from 192.168.1.200 port 40002 ssh2
+Dec 10 00:10:30 demo-vm sshd[8601]: Failed password for root from 192.168.1.200 port 40003 ssh2
+Dec 10 00:10:40 demo-vm sshd[6345]: Invalid user admin from 192.168.1.200 port 40004
+Dec 10 00:10:40 demo-vm sshd[8217]: Failed password for invalid user admin from 192.168.1.200 port 40004 ssh2
+Dec 10 00:10:50 demo-vm sshd[4200]: Failed password for invalid user admin from 192.168.1.200 port 40005 ssh2
+Dec 10 00:11:00 demo-vm sshd[9505]: Invalid user admin from 192.168.1.200 port 40006
+Dec 10 00:11:00 demo-vm sshd[4828]: Failed password for root from 192.168.1.200 port 40006 ssh2
+Dec 10 00:11:10 demo-vm sshd[5819]: Failed password for invalid user admin from 192.168.1.200 port 40007 ssh2
+Dec 10 00:11:25 demo-vm sshd[9188]: Connection closed by invalid user admin 192.168.1.200 port 40007 [preauth]
+Dec 10 00:11:40 demo-vm systemd-logind[640]: New session 14 of user alice.
+Dec 10 00:20:00 demo-vm sshd[4050]: Accepted publickey for deploy from 192.168.1.12 port 45589 ssh2
+Dec 10 00:20:00 demo-vm sshd[2542]: pam_unix(sshd:session): session opened for user deploy(uid=1000) by (uid=0)
+Dec 10 00:20:00 demo-vm CRON[2211]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 10 00:24:00 demo-vm sshd[8492]: Failed password for invalid user test from 10.0.0.50 port 45002 ssh2
+Dec 10 00:20:11 demo-vm sshd[2100]: Failed password for invalid user admin from
+Dec 10 00:25:00 demo-vm sshd[9656]: Failed password for bob from 192.168.1.11 port 51234 ssh2
+Dec 10 00:25:15 demo-vm sshd[2034]: Accepted password for bob from 192.168.1.11 port 51236 ssh2
+Dec 10 00:27:00 demo-vm sshd[8316]: pam_unix(sshd:session): session closed for user deploy
+Dec 10 00:30:00 demo-vm CRON[2211]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 10 00:30:00 demo-vm sshd[2363]: Failed password for invalid user ubuntu from 192.168.1.99 port 47000 ssh2
+Dec 10 00:30:20 demo-vm sshd[5161]: Failed password for invalid user oracle from 192.168.1.99 port 47001 ssh2
+Dec 10 00:30:40 demo-vm sshd[6165]: Failed password for invalid user postgres from 192.168.1.99 port 47002 ssh2
+Dec 10 00:31:00 demo-vm sshd[4762]: Failed password for invalid user git from 192.168.1.99 port 47003 ssh2
+Dec 10 00:31:20 demo-vm sshd[9403]: Failed password for invalid user pi from 192.168.1.99 port 47004 ssh2
+Dec 10 00:31:40 demo-vm sshd[5735]: Failed password for invalid user mysql from 192.168.1.99 port 47005 ssh2
+Dec 10 00:33:20 demo-vm sshd[2485]: Accepted password for alice from 192.168.1.10 port 39941 ssh2
+Dec 10 00:33:20 demo-vm sshd[9825]: pam_unix(sshd:session): session opened for user alice(uid=1000) by (uid=0)
+Dec 10 00:38:00 demo-vm sshd[5557]: Failed password for invalid user test from 10.0.0.50 port 45003 ssh2
+Dec 10 00:40:00 demo-vm CRON[2211]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Feb 30 00:25:00 demo-vm sshd[2101]: Failed password for invalid user x from 192.168.1.5 port 1 ssh2
+Dec 10 00:40:20 demo-vm sshd[1686]: pam_unix(sshd:session): session closed for user alice
+Dec 10 00:43:20 demo-vm sshd[8421]: Accepted password for bob from 192.168.1.11 port 49511 ssh2
+Dec 10 00:43:20 demo-vm sshd[3580]: pam_unix(sshd:session): session opened for user bob(uid=1000) by (uid=0)
+Dec 10 00:50:20 demo-vm sshd[1245]: pam_unix(sshd:session): session closed for user bob
+Dec 10 00:52:00 demo-vm sshd[7664]: Failed password for invalid user test from 10.0.0.50 port 45004 ssh2
+
